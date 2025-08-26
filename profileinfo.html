@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profiling</title>
+    <link rel="stylesheet" href="profileinfo.css">
+</head>
+
+<body>
+    <h3>Fill Your Profile</h3>
+    
+    <div class="picContainer">
+
+        <div class="photo">
+            <img src="payzen img/user-3296.png" alt="" id="profileImg" width="150px">
+        </div>
+
+        <label for="filing"><img src="payzen img/pencil.png" alt="" width="50px" id="labe"></label>
+        <input type="file" name="" id="filing" accept="image/*" style="display: none;">
+    </div>
+
+
+
+    <br>
+    <input type="text" id="firstname" placeholder="Firstname">
+    <br><input type="text" id="Lastname" placeholder="Lastname">
+    <br><input type="text" id="email" placeholder="Email">
+    <br><input type="date" id='date'>
+    <br><input type="text" id="number" minlength="10" maxlength="10">
+    <p5>+234</p5>
+    <button id="continue" onclick="sendToPage()">Continue</button>
+
+
+    <script>
+
+        document.getElementById("filing").addEventListener("change", function (e) {
+            const file = e.target.files[0]
+            const profileImg = document.getElementById("profileImg")
+
+            if (file && file.type.startsWith("image/")) {
+                const reader = new FileReader()
+                reader.onload = function (event) {
+                    profileImg.src = event.target.result;
+                }
+                profileImg.style.borderRadius = "50%"
+                profileImg.style.height = "160px"
+                profileImg.style.width = "160px"
+                reader.readAsDataURL(file)
+            }
+
+            const imageURL = URL.createObjectURL(file)
+
+            sessionStorage.setItem("uploadedImg", e.target.result)
+        })
+
+        const firstname = document.getElementById("firstname")
+        const lastname = document.getElementById("Lastname")
+        const email = document.getElementById("email")
+        const date = document.getElementById("date")
+        const phone = document.getElementById("number")
+
+
+        function sendToPage() {
+            const phonevalue = phone.value
+            const firstnameVal = firstname.value
+            const lastnameVal = lastname.value
+            const emailVal = email.value
+            const dateVal = date.value
+
+
+            localStorage.setItem("phoneVal", phonevalue)
+            localStorage.setItem("email", emailVal)
+            localStorage.setItem("firstnameVal", firstnameVal)
+            localStorage.setItem("lastnameVal", lastnameVal)
+            localStorage.setItem("dateVal", dateVal)
+
+
+
+
+
+
+
+            window.location.href = "thumbprinting.html"
+        }
+
+
+
+
+    </script>
+</body>
+
+</html>

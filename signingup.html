@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign up</title>
+    <link rel="stylesheet" href="signingup.css">
+</head>
+<body>
+    <div class="block" id="block">
+    <img src="payzen img/letter-p.png" alt="" id="logo">
+    <h3>Create Your Account</h3>
+    <input type="text" id="signup-email" placeholder="Email">
+    <input type="password" id="signup-password" placeholder="Password">
+<p id="errormsg">Password must be at leats 8 characters.</p>
+    <br>
+   <!-- <input type="checkbox" name="" id="checkbox">
+    
+    <p4>By continuing you accept our Privacy policy</p4>
+<br>-->
+    <button onclick="window.location.href='reasons.html'" id="signup">Sign Up</button>
+    <br>
+    <p class="or">or continue with</p>
+    <br>
+   <ul>
+
+    <li onclick="window.location.href='signingup.html'"> <img src="payzen img/apple-logo.png" class="scale" alt=""></li>
+    <li onclick="window.location.href='signingup.html'"> <img src="payzen img/icons8-google-48.png" id="google" alt=""></li>
+    <li onclick="window.location.href='signingup.html'"><img src="payzen img/email.png" class="scale" alt=""></li>
+   </ul>
+
+<p2 class="already">Already have an account?<a href="signingin.html">Sign In</a></p2>
+</div>
+<script>
+    const password= document.getElementById("signup-password")
+    
+    password.addEventListener("input", function(){
+        const passwordinput=this
+        const msg=document.getElementById("errormsg")
+let minvalue= 8
+    let maxlenght= 8
+
+if(passwordinput.value.length < minvalue || passwordinput.value.length < maxlenght){
+msg.style.display="flex"
+password.style.borderColor="red"
+}
+
+else{
+    msg.style.display="none"
+    password.style.borderColor="#ff8500"
+}
+    })
+    
+</script>
+</body>
+</html>

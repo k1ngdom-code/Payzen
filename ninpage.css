@@ -1,0 +1,200 @@
+@media (max-width:360px) {
+     html, body{
+        padding: 0;
+        margin: 0;
+        width: 100%;
+        height: 100%;
+        overflow-x: hidden;
+
+}
+
+#logo{
+    display: flex;
+    transform: translate(120px, 100px);
+}
+
+
+h3{
+    display: flex;
+    transform: translate(30px, 120px);
+    font-size: 30px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color:#ff8500;
+    font-weight: 500;
+
+}
+
+input{
+    border: 2px solid #ff8500;
+    width: 330px;
+    display: block;
+    transform: translate(10px, 130px);
+    height: 50px;
+    border-radius: 10px;
+
+}
+#alert{
+    transform: translate(20px, 140px);
+    color: red;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+#validate{
+     width: 300px;
+    padding: 10px;
+    border-radius: 20px;
+    border: 2px solid #ff8500;
+    background-color: #ff8500;
+    font-size: 15px;
+    font-weight: 600;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color:black;
+    transform: translate(30px,280px);
+}
+#skip{
+     width: 300px;
+    padding: 10px;
+    border-radius: 20px;
+    border: 2px solid #ff8500;
+    background-color: white;
+    font-size: 15px;
+    font-weight: 600;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color:#ff8500;
+     transform: translate(20px,290px);
+}
+.boxx{
+    transform: translateX(-10px)
+}
+
+}
+
+
+@media(max-width:375px){
+     html, body{
+        padding: 0;
+        margin: 0;
+        width: 100%;
+        height: 100%;
+        overflow-x: hidden;
+
+}
+#logo{
+    display: flex;
+    transform: translate(110px, 100px);
+}
+
+
+h3{
+    display: flex;
+    transform: translate(30px, 120px);
+    font-size: 30px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color:#ff8500;
+    font-weight: 500;
+
+}
+
+input{
+    border: 2px solid #ff8500;
+    width: 330px;
+    display: block;
+    transform: translate(10px, 130px);
+    height: 50px;
+    border-radius: 10px;
+
+}
+#alert{
+    transform: translate(20px, 140px);
+    color: red;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+#validate{
+     width: 300px;
+    padding: 10px;
+    border-radius: 20px;
+    border: 2px solid #ff8500;
+    background-color: #ff8500;
+    font-size: 15px;
+    font-weight: 600;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color:black;
+    transform: translate(30px,240px);
+}
+#skip{
+     width: 300px;
+    padding: 10px;
+    border-radius: 20px;
+    border: 2px solid #ff8500;
+    background-color: white;
+    font-size: 15px;
+    font-weight: 600;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color:#ff8500;
+     transform: translate(30px,240px);
+}
+
+
+}
+
+@media(max-width:414px){
+    #logo{
+    display: flex;
+    transform: translate(120px, 100px);
+}
+
+
+h3{
+    display: flex;
+    transform: translate(40px, 120px);
+    font-size: 30px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color:#ff8500;
+    font-weight: 500;
+
+}
+
+input{
+    border: 2px solid #ff8500;
+    width: 330px;
+    display: block;
+    transform: translate(10px, 130px);
+    height: 50px;
+    border-radius: 10px;
+
+}
+#alert{
+    transform: translate(20px, 140px);
+    color: red;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+#validate{
+     width: 300px;
+    padding: 10px;
+    border-radius: 20px;
+    border: 2px solid #ff8500;
+    background-color: #ff8500;
+    font-size: 15px;
+    font-weight: 600;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color:black;
+    transform: translate(40px,310px);
+}
+#skip{
+     width: 300px;
+    padding: 10px;
+    border-radius: 20px;
+    border: 2px solid #ff8500;
+    background-color: white;
+    font-size: 15px;
+    font-weight: 600;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color:#ff8500;
+     transform: translate(40px,320px);
+}
+
+
+
+}

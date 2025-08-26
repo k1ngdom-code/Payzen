@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign In</title>
+    <link rel="stylesheet" href="signingup.css">
+    
+</head>
+<body>
+    <div class="block" id="block">
+    <img src="payzen img/letter-p.png" alt="" id="logo">
+    <h3>Sign In To Your Account</h3>
+    <input type="text" id="signup-email" placeholder="Email">
+    <input type="password" id="signup-password" placeholder="Password">
+<p id="error">Password must be at leats 8 characters.</p>
+    <br>
+
+    <button onclick="move()" id="signup">Sign In</button>
+    <br>
+    <p class="or">or continue with</p>
+    <br>
+   <ul>
+
+    <li onclick="window.location.href='signingup.html'"> <img src="payzen img/apple-logo.png" class="scale" alt=""></li>
+    <li onclick="window.location.href='signingup.html'"> <img src="payzen img/icons8-google-48.png" id="google" alt=""></li>
+    <li onclick="window.location.href='signingup.html'"><img src="payzen img/email.png" class="scale" alt=""></li>
+   </ul>
+
+   <p2 class="back"><a href="signingup.html">Back to sign up</a></p2>
+<script>
+    function move(){
+    localStorage.setItem("signinpasswordVal", document.getElementById("signup-password").value)
+    localStorage.setItem("signinemailVal", document.getElementById("signup-email").value)
+window.location.href='homepage.html'    
+}
+    </script>
+</body>
+</html>

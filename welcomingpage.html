@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign in</title>
+     <style>
+        @media (max-width:360px) {
+    html, body{
+        padding: 0;
+        margin: 0;
+        width: 100%;
+        height: 100%;
+        overflow-x: hidden;
+    }
+
+#centerlogo{
+display: flex;
+justify-content: center;
+align-items: center;
+transform: translate(116px, 170px) scale(0.5);
+
+}
+
+h3{
+   transform: translate(80px, 180px);
+   font-size: 30px;
+   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+p1{
+margin-top:200px;
+display:flex;
+width: 320px;
+transform: translateX(20px);
+font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+font-size: 16px;
+}
+
+li{
+display: block;
+margin-bottom: 20px;
+border: 3px solid #ff8500;
+width:320px;
+transform: translateX(-20px);
+border-radius: 20px;
+justify-content: center;
+align-items: center;
+height: 50px
+}
+
+li img{
+transform:scale(0.7) translateY(-7px);
+width:60px;
+}
+
+
+li p{
+   
+    display: flex;
+    transform: translateX(70px) translateY(-65px);
+    font-size: 18px;
+    font-weight: 200;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+
+}
+
+
+html p3{
+      transform: translateX(70px) ;
+      display: flex;
+}
+
+p4{
+    display: flex;
+      transform: translateX(10px) translateY(20px);
+      width: 350px;
+      position: absolute;
+}
+a{
+    text-decoration:none;
+    color:#ff8500
+}
+}
+
+@media (max-width:375px){
+     html, body{
+        padding: 0;
+        margin: 0;
+        width: 100%;
+        height: 100%;
+        overflow-x: hidden;
+    }
+
+#centerlogo{
+display: flex;
+justify-content: center;
+align-items: center;
+transform: translate(116px, 170px);
+}
+
+h3{
+   transform: translate(80px, 180px);
+   font-size: 30px;
+   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+p1{
+margin-top:200px;
+display:flex;
+width: 320px;
+transform: translateX(20px);
+font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+font-size: 16px;
+}
+
+li{
+display: block;
+margin-bottom: 20px;
+border: 3px solid #ff8500;
+width:320px;
+transform: translateX(-20px);
+border-radius: 20px;
+justify-content: center;
+align-items: center;
+height: 50px
+}
+
+li img{
+transform:scale(0.7) translateY(-7px);
+width:60px;
+}
+
+
+li p{
+   
+    display: flex;
+    transform: translateX(70px) translateY(-65px);
+    font-size: 18px;
+    font-weight: 200;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+
+}
+
+
+html p3{
+      transform: translateX(70px) ;
+      display: flex;
+}
+
+p4{
+    display: flex;
+      transform: translateX(10px) translateY(20px);
+      width: 350px;
+      position: absolute;
+}
+a{
+    text-decoration:none;
+    color:#ff8500
+}
+}
+
+@media (max-width:414px) {
+     html, body{
+        padding: 0;
+        margin: 0;
+        width: 100%;
+        height: 100%;
+        overflow-x: hidden;
+    }
+
+#centerlogo{
+display: flex;
+justify-content: center;
+align-items: center;
+transform: translate(50px, 40px) scale(0.6);
+
+}
+
+h3{
+   transform: translate(30px, 0px);
+   font-size: 26px;
+   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+p1{
+margin-top:-20px;
+display:flex;
+width: 300px;
+transform: translateX(20px);
+font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+font-size: 15px;
+}
+
+li{
+display: block;
+margin-bottom: 20px;
+border: 3px solid #ff8500;
+width:300px;
+transform: translateX(-70px) scale(0.65);
+border-radius: 20px;
+justify-content: center;
+align-items: center;
+height: 50px
+}
+
+li img{
+transform:scale(0.7) translateY(-7px);
+width:60px;
+}
+
+
+li p{
+   
+    display: flex;
+    transform: translateX(70px) translateY(-65px);
+    font-size: 18px;
+    font-weight: 200;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+
+}
+
+
+html p3{
+      transform: translateX(70px) ;
+      display: flex;
+}
+
+p4{
+    display: flex;
+      transform: translateX(10px) translateY(20px);
+      width: 350px;
+      position: absolute;
+}
+a{
+    text-decoration:none;
+    color:#ff8500
+}
+}
+    </style>
+</head>
+<body>
+    <img src="payzen img\letter-p.png" alt="" id="centerlogo">
+<h3>Welcome Back!</h3>
+<p1 id="msg">Hello there!. Sign up here. If you already have an account, log in.</p1>
+
+<ul id="loginmethods">
+    <li onclick="signingup()"><img src="payzen img/apple-logo.png" alt=""><p>Continue with Apple</p></li>
+    <li onclick="signingup()"><img src="payzen img/email.png" alt=""><p>Continue with Email</p></li>
+ </ul>
+
+
+ <p3>Alredy have an account?<a href="signingin.html">Log In</a>
+ </p3>
+<br>
+ <p4>
+    By continuing, you have accepted the Terms of use
+ and Privacy Policy
+ </p4>
+
+ <script>
+    function signingup(){
+        window.location.href="signingup.html"
+    }
+ </script>
+</body>
+</html>

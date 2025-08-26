@@ -1,0 +1,415 @@
+@media (max-width:360px){
+     html, body{
+        padding: 0;
+        margin: 0;
+        width: 100%;
+        height: 100%;
+        overflow-x: hidden;
+     margin-right: -50px;
+    
+    }
+
+ .block{
+    transform: translateX(-10px);display: block;
+}
+
+#logo{
+    display: flex;
+    transform: scale(0.5) translateX(120px);
+}
+h3{
+    display: flex;
+    transform: translateX(40px);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+input{
+    display: flex;
+    margin-bottom: 20px;
+    transform: translateX(10px);
+    width: 220px;
+    padding: 5px;
+    border-radius: 10px;
+    background-color: rgb(238, 237, 235);
+    border: 1px solid #ff8500;
+    transition: 0.3s ease;
+}
+input:focus{
+    outline:none;
+}
+input:focus::placeholder{
+    display: flex;
+    transform: translateY(-20px) scale(0.6);
+    z-index: 1;
+}
+
+input:placeholder{
+    color:black;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+}
+
+html #checkbox{
+   display: flex;
+   transform: translateX(-130px); 
+   color: #ff8500;
+   border:1px solid #ff8500;
+}
+
+p4{
+    display: flex;
+transform: translateY(-33px) translateX(25px);
+color:#ff8500;
+font-size: 12px;
+width: 200px;
+font-weight: 600;
+
+}
+#signup{
+    width: 280px;
+    padding: 10px;
+    border-radius: 20px;
+    border: 2px solid #ff8500;
+    background-color: #ff8500;
+    font-size: 15px;
+    font-weight: 600;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: white;  
+    transform:translateX(-10px)
+}
+
+.or{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    transform: translateX(70px);
+    padding-top: 10px;
+}
+#error{
+    display: none;
+    color: red;
+    transform: translateX(10px) translateY(-10px);
+}
+
+ul{
+    display: flex;
+    margin-right: 20px;
+}
+
+li{
+    margin-right: 40px;
+    display: block;
+    border: 2px solid;
+    width: 100px;
+    height: 50px;
+    transform: translateX(-50px);
+    border-radius: 10px;
+}
+li img{
+    display: flex;
+    
+}
+
+.scale{
+    display: flex;
+    transform: scale(0.4) translateY(-20px);
+}
+#google{
+    padding: 22px;
+    display: flex;
+    transform: translateY(-10px);
+}
+
+html .already{
+    display: flex;
+    transform: translate(30px, -100px);
+    position:absolute
+}
+
+.already a{
+    text-decoration: none;
+    color: #ff8500;
+}
+}
+
+
+@media (max-width:375px){
+    html, body{
+        padding: 0;
+        margin: 0;
+        width: 100%;
+        height: 100%;
+        overflow-x: hidden;
+     margin-right: -10px;
+    
+    }
+
+ .block{
+transform: translateX(10px);;
+}
+html #block{
+    margin-left:-20px
+}
+
+#logo{
+    display: flex;
+    transform: scale(0.5) translateX(10px);
+}
+h3{
+    display: flex;
+    transform: translateX(40px);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    
+}
+input{
+    display: flex;
+    margin-bottom: 20px;
+    transform: translateX(10px);
+    width: 220px;
+    padding: 5px;
+    border-radius: 10px;
+    background-color: rgb(238, 237, 235);
+    border: 1px solid #ff8500;
+    transition: 0.3s ease;
+}
+input:focus{
+    outline:none;
+}
+input:focus::placeholder{
+    display: flex;
+    transform: translateY(-20px) scale(0.6);
+    z-index: 1;
+}
+
+input:placeholder{
+    color:black;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+}
+
+#checkbox{
+   display: flex;
+   transform: translateX(-120px); 
+   color: #ff8500;
+   border:1px solid #ff8500;
+}
+
+p4{
+    display: flex;
+transform: translateY(-33px) translateX(25px);
+color:#ff8500;
+font-size: 12px;
+width: 200px;
+font-weight: 600;
+
+
+}
+#signup{
+    width: 280px;
+    padding: 10px;
+    border-radius: 20px;
+    border: 2px solid #ff8500;
+    background-color: #ff8500;
+    font-size: 15px;
+    font-weight: 600;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: white;  
+    transform:translateX(-10px)
+}
+
+.or{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    transform: translateX(70px);
+    padding-top: 10px;
+}
+ul{
+    display: flex;
+    margin-right: 20px;
+    transform: translateY(-20px);
+}
+
+li{
+    margin-right: 40px;
+    display: block;
+    border: 2px solid;
+    width: 100px;
+    height: 50px;
+    transform: translateX(-50px);
+    border-radius: 10px;
+}
+li img{
+    display: flex;
+    
+}
+
+.scale{
+    display: flex;
+    transform: scale(0.4) translateY(-20px);
+}
+#google{
+    padding: 22px;
+    display: flex;
+    transform: translateY(-10px);
+}
+
+html .already{
+    display: flex;
+    transform: translate(60px, 100px);
+    margin-top: -110px;
+}
+
+.already a{
+    text-decoration: none;
+    color: #ff8500;
+}
+
+#error{
+    display: none;
+    color: red;
+    transform: translateX(10px) translateY(-10px);
+}
+.back a{
+        display:flex;
+        transform:translateX(110px)
+    }
+
+}
+
+html .back a{
+        color:#ff8500;
+        text-decoration: none;
+    }
+
+
+@media(max-width:414px){
+html, body{
+        padding: 0;
+        margin: 0;
+        width: 100%;
+        height: 100%;
+        overflow-x: hidden;
+     margin-right: -50px;
+    
+    }
+
+    .back a{
+        display:flex;
+        transform:translateX(110px) translateY(20px)
+    }
+
+#errormsg{
+    display: none;
+    color: red;
+    transform: translateX(10px) translateY(-10px);
+}
+
+.block{
+    transform: translateX(50px);
+    
+}
+
+#logo{
+    display: flex;
+    transform: scale(0.5) translateX(180px);
+}
+h3{
+    display: flex;
+    transform: translateX(70px);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+input{
+    display: flex;
+    margin-bottom: 20px;
+    transform: translateX(10px);
+    width: 280px;
+    padding: 11px;
+    border-radius: 10px;
+    background-color: rgb(238, 237, 235);
+    border: 1px solid #ff8500;
+    transition: 0.3s ease;
+}
+input:focus{
+    outline:none;
+}
+input:focus::placeholder{
+    display: flex;
+    transform: translateY(-20px) scale(0.6);
+    z-index: 1;
+}
+
+input:placeholder{
+    color:black;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+}
+
+#checkbox{
+   display: flex;
+   transform: translateX(-100px); 
+   color: #ff8500;
+   border:1px solid #ff8500;
+}
+
+p4{
+    display: flex;
+transform: translateY(-33px) translateX(25px);
+color:#ff8500;
+font-size: 15px;
+width: 290px;
+font-weight: 600;
+
+}
+#signup{
+    width: 280px;
+    padding: 10px;
+    border-radius: 20px;
+    border: 2px solid #ff8500;
+    background-color: #ff8500;
+    font-size: 15px;
+    font-weight: 600;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: white;  
+    transform:translateX(20px)
+}
+
+.or{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    transform: translateX(100px);
+    padding-top: 10px;
+}
+ul{
+    display: flex;
+    margin-right: 20px;
+}
+
+li{
+    margin-right: 40px;
+    display: block;
+    border: 2px solid;
+    width: 100px;
+    height: 50px;
+    transform: translateX(-20px);
+    border-radius: 10px;
+}
+li img{
+    display: flex;
+    
+}
+
+.scale{
+    display: flex;
+    transform: scale(0.4) translateY(-20px);
+}
+#google{
+    padding: 22px;
+    display: flex;
+    transform: translateY(-10px);
+}
+
+.already{
+    display: flex;
+    transform: translate(50px, 50px);
+}
+
+.already a{
+    text-decoration: none;
+    color: #ff8500;
+}
+}

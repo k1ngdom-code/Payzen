@@ -1,0 +1,183 @@
+@media (max-width:414px){
+ html, body{
+        padding: 0;
+        margin: 0;
+        width: 100%;
+        height: 100%;
+        overflow-x: hidden;
+
+}
+
+h3{
+    display: flex;
+    transform: translate(30px, -12px);
+    font-size: 27px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color:#ff8500;
+    font-weight: 500;
+   padding-left: 8px;
+    width: 210px;
+    justify-content: left;
+border-left: 3px solid #ff8500;
+}
+.picContainer{
+    display: flex;
+    justify-content: center;
+    border-radius: 50%;
+    transform: translate(30px);
+    
+}
+#labe{
+    display: flex;
+    transform: translate(-50px,100px) scale(0.5);
+    border: 1px solid #ff8500;
+   padding: 5px;
+   border-radius:5px ;
+   background-color: #ff8500;
+
+
+}
+label img{
+    display: flex;
+    transform: scale(0.8);
+    
+}
+
+
+input{
+    width: 320px;
+    display: flex;
+    margin-bottom: 20px;
+    transform: translate(20px, 020px);
+    height: 30px;
+    border:2px solid #ff8500;
+    border-radius: 10px;
+    justify-content: center;
+    padding: 5px;
+    background-color: rgb(247, 248, 248);
+}
+input:focus{
+    outline: none;
+}
+
+input:placeholder{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+#continue{
+     width: 300px;
+    padding: 10px;
+    border-radius: 20px;
+    border: 2px solid #ff8500;
+    background-color: #ff8500;
+    font-size: 15px;
+    font-weight: 600;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color:black;
+    transform: translate(50px, 20px);
+}
+p5{
+    display: flex;
+    transform: translate(30px, -35px);
+    font-size: 20px;
+    border-right: 3px solid #ff8500;
+    width: 50px;
+font-weight: 600;
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+#number{
+    display: flex;
+  width: 250px;
+  transform: translate(90px, 20px);
+}
+}
+
+
+@media (max-width:375px) {
+    html, body{
+        padding: 0;
+        margin: 0;
+        width: 100%;
+        height: 100%;
+        overflow-x: hidden;
+
+}
+
+h3{
+    display: flex;
+    transform: translate(30px, -12px);
+    font-size: 27px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color:#ff8500;
+    font-weight: 500;
+   padding-left: 8px;
+    width: 210px;
+    justify-content: left;
+border-left: 3px solid #ff8500;
+}
+.picContainer{
+    display: flex;
+    justify-content: center;
+    border-radius: 50%;
+transform: translate(30px);
+        
+    
+}
+#labe{
+    display: flex;
+    transform: translate(-50px,100px) scale(0.5);
+    border: 1px solid #ff8500;
+   padding: 5px;
+   border-radius:5px ;
+   background-color: #ff8500;
+
+
+}
+label img{
+    display: flex;
+    transform: scale(0.8);
+
+}
+
+input{
+    width: 320px;
+    display: flex;
+    margin-bottom: 20px;
+    transform: translate(20px, 020px);
+    height: 30px;
+    border:2px solid #ff8500;
+    border-radius: 10px;
+    justify-content: center;
+    padding: 5px;
+    background-color: rgb(247, 248, 248);
+}
+input:focus{
+    outline: none;
+}
+
+input:placeholder{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+#continue{
+     width: 300px;
+    padding: 10px;
+    border-radius: 20px;
+    border: 2px solid #ff8500;
+    background-color: #ff8500;
+    font-size: 15px;
+    font-weight: 600;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color:black;
+    transform: translate(40px, 30px);
+    margin-bottom: 10px;
+}
+
+}
+
+
+
+@media (max-width:360px) {
+  
+}
+
+
+

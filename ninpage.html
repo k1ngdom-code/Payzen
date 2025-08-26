@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nin validation</title>
+    <link rel="stylesheet" href="ninpage.css">
+</head>
+<body>
+    <img src="payzen img/letter-p.png" alt="" id="logo">
+    <h3>
+        Please enter your NIN
+    </h3>
+    <p id="alert" style="display: none;">Please enter a valid NIN</p>
+    <input type="number" maxlength="10" style="#nininput:focus{outline: none};" id="nininput" placeholder="eg.1234567890">
+    <div class="boxx">
+    <button style="display: none;" id="validate" onclick="window.location.href='profileinfo.html'">Validate and Continue</button>
+    <button style="display: none;" onclick="window.location.href='profileinfo.html'" id="skip">Skip process</button>
+    </div>
+</body>
+<script>
+    const nin= document.getElementById("nininput")
+    const validate= document.getElementById("validate")
+
+
+ nin.addEventListener("input", function () {
+            const nininput = this
+            const error= document.getElementById("alert") 
+            const minlenght = 10
+            const maxlenght = 10
+
+            if (nininput.value.length < minlenght || nininput.value.length < maxlenght) {
+                nininput.style.borderColor = "red"
+                error.style.display = "flex"
+                document.getElementById("validate").style.display="none"
+document.getElementById("skip").style.display="none"
+ 
+            } else if (nininput.value.length === (minlenght - 5)) {
+                nininput.style.borderColor = "red"
+                error.style.display = "flex"
+            }else if(nininput.value === ""){
+            }
+
+            else {
+                nininput.style.borderColor = "#ff8500"
+                error.style.display = "none"
+                document.getElementById("validate").style.display="block"
+document.getElementById("skip").style.display="block"
+ 
+            }
+
+
+
+        })
+
+
+    validate.addEventListener("click", function(){
+       localStorage.setItem("nin", nin.value)
+    })
+</script>
+</html>

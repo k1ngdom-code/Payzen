@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Statistics</title>
+
+<style>
+    @media (max-width:414px) {
+
+        html,
+        body {
+            padding: 0;
+            margin: 0;
+            width: 100%;
+            height: 100%;
+            overflow-x: hidden;
+
+        }
+
+        p {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: #ff8500;
+            font-size: 20px;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            transform: translate(0px, 200px);
+        }
+
+        .graph {
+            display: flex;
+            justify-content: center;
+            transform: translate(160px, 230px);
+        }
+
+        #bottomNav {
+            position: fixed;
+            z-index: 1;
+            margin-top: -300px;
+            display: flex;
+            background-color: #d87102;
+        }
+
+        #bottomNav ul {
+            display: flex;
+            position: fixed;
+            border: 2px solid #ff8500;
+            width: 350px;
+            transform: translate(17px, 880px) scale(0.93);
+            border-radius: 30px;
+            background-color: white;
+            box-shadow: 1px 1px 10px;
+        }
+
+        #bottomNav ul li {
+            display: block;
+            flex-direction: row;
+            margin-right: 60px;
+        }
+.lisbox{
+    position:absolute
+}
+
+        #trans{
+            position: absolute;
+        }
+
+        #statlist li {
+            display: block;
+
+            font-size: 20px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            border: 2px solid #ff8500;
+            border-radius: 10px;
+            width: 340px;
+            padding: 15px;
+            transform: translate(-15px, 20px);
+            height: 40px;
+            margin-bottom: 10px;
+        }
+
+        #boxtitle {
+            color: #d87102;
+            transform: translate(-5px, -10px);
+
+        }
+
+        #phonenum {
+            transform: translate(230px, -20px);
+            display: flex;
+        }
+
+        #boxtitle img {
+            transform: translateY(-5px);
+            padding-right: 5px;
+        }
+
+        #transdate {
+            transform: translate(234px, -28px) scale(0.5);
+            background-color: whitesmoke;
+            padding: 3px;
+            color: #ff8500;
+            display: flex;
+            width: 140px;
+            height: 30px;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        p10 {
+            transform: translate(0px, -65px);
+            display: block;
+        }
+
+        #amountdn {
+            transform: translate(-15px, -20px);
+            font-weight: 110;
+            padding-left: 1px;
+
+        }
+
+        #statlistings li {
+            margin-bottom: 10px;
+        }
+    }
+
+    @media (max-width:375px) {
+
+        html,
+        body {
+            padding: 0;
+            margin: 0;
+            width: 100%;
+            height: 100%;
+            overflow-x: hidden;
+
+        }
+
+        .graph {
+            transform: translate(140px, 230px);
+        }
+
+        #bottomNav {
+            position: fixed;
+        }
+
+        #bottomNav ul {
+            transform: translate(10px, 870px) scale(0.91);
+        }
+
+        .tbox {
+            width: 300px;
+            height: 40px;
+
+        }
+
+        #phoneno {
+            transform: translate(200px, -20px);
+            display: flex;
+        }
+
+        #thatdate {
+            transform: translate(225px, -28px) scale(0.5);
+        }
+        html #statlist li{
+            scale: 0.95;
+        }
+    }
+
+    @media (min-height:812px) {
+        #bottomNav ul {
+            transform: translate(10px, 1006px) scale(0.92);
+            width: 350px;
+        }
+
+        #bottomNav ul li {
+            transform: translate(-20px);
+            margin-right: 75px;
+        }
+        html #statlist li{
+    margin-left: -5px;
+    scale: 0.99;
+}
+    }
+
+    
+
+
+    @media (min-height:896px) {
+      html #bottomNav ul {
+            transform: translate(25px, 1036px) scale(0.95);
+            width: 340px;
+        }
+
+       html #bottomNav ul li {
+            transform: translate(-20px);
+            margin-right: 70px;
+        }
+html #statlist li{
+    margin-left: 5px;
+}
+    }
+     @media (min-height:844px){
+        html #bottomNav ul {
+            transform: translate(20px, 1026px) scale(0.95);
+            width: 340px;
+        }
+
+       html #bottomNav ul li {
+            transform: translate(-20px);
+            margin-right: 75px;
+        }
+#statlist li{
+    margin-left: 5px;
+}
+     }
+
+    @media (max-width:360px) {
+
+        html,
+        body {
+            padding: 0;
+            margin: 0;
+            width: 100%;
+            height: 100%;
+            overflow-x: hidden;
+
+        }
+
+        #bottomNav {
+            position: fixed;
+        }
+
+        #bottomNav ul {
+            transform: translate(-20px, 890px) scale(0.85);
+        }
+
+        .tbox {
+            width: 310px;
+            transform: translate(-35px, 20px)
+        }
+
+        #phoneno {
+            transform: translate(200px, -20px) scale(0.9);
+            display: flex;
+        }
+    }
+    
+</style>
+</head>
+<body>
+    <div id="trans" style="display:block">
+        <div class="listbox">
+        <ul id="statlist">
+           <!--- <li>
+                <span id="boxtitle"><img src="payzen img/phone.png" width="20px"></span>
+                <span id="phonenum">07065004320</span>
+                <span id="transdate">20-20-2025</span>
+                <p10 id="p10"> &#x20A6 <span id="amountdn">000</span></p10>
+            </li>
+        -->
+            
+        </ul>
+    </div>
+    </div>
+
+    <div id="showWhenEmpty" style="display:none; position: absolute;">
+        <p style="transform: translate(90px,200px);">No recent activity to display</p>
+        <img src="payzen img/diagram(1).png" alt="" class="graph">
+    </div>
+    <div id="bottomNav">
+        <ul>
+            <li><img onclick="window.location.href='homepage.html'" src="payzen img/home - Copy.png" alt=""></li>
+            <li><img onclick="window.location.href='statistics.html'" src="payzen img/diagram.png" alt=""></li>
+            <li><img onclick="window.location.href='settings.html'" src="payzen img/setting - Copy.png" alt=""></li>
+        </ul>
+    </div>
+
+    <script>
+
+   
+const phonestr= localStorage.getItem("topupPhone")
+const amountstr= localStorage.getItem("topupAmount")
+const datestr= localStorage.getItem("date")
+
+ document.addEventListener("DOMContentLoaded", function()
+{
+    const transDisplay = document.getElementById("statlist")
+
+    const liElement= document.createElement("li")
+    liElement.innerHTML=`
+ 
+                <span id="boxtitle"><img src="payzen img/phone.png" width="20px"></span>
+                <span id="phonenum">${phonestr}</span>
+                <span id="transdate">${datestr}</span>
+                <p10 id="p10"> &#x20A6 <span id="amountdn">${amountstr}</span></p10>
+                
+    `
+    transDisplay.appendChild(liElement)
+   
+}
+)
+
+ 
+            
+
+
+
+
+
+        /*function displaydata() {
+            const transDisplay = document.getElementById("statlistings")
+            const dataItems = JSON.parse(localStorage.getItem("dataList")) || []
+
+            transDisplay.innerHTML = ''
+            dataItems.forEach(item => {
+                const li = document.createElement("li")
+                li.className = "tbox"
+                li.innerHTML = `
+   <li>
+        <span id="boxtitle"><img src="payzen img/phone.png" width="20px"></span>
+                <span id="phonenum">07065004320</span>
+                <span id="transdate">20-20-2025</span>
+                <p10 id="p10"> &#x20A6 <span id="amountdn">000</span></p10>
+            </li>
+`
+                transDisplay.appendChild(li)
+            });
+
+        }*/
+        displaydata()
+        window.addEventListener("storage", function (e) {
+            if (event.key === 'dataList') {
+                displaydata()
+            }
+        })   
+    </script>
+</body>
+
+</html>

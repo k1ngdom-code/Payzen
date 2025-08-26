@@ -1,0 +1,28 @@
+<!DOCtype html>
+<html>
+<head>
+
+    <title>Testing</title>
+</head>
+</html>
+
+<body>
+<input type="text" id="inputfield">
+<button id="submit" onclick="go()">Go</button>
+
+<script>
+
+
+function go(){
+    const input= document.getElementById("inputfield")
+const button= document.getElementById("submit")
+const inputValue= input.value
+
+button.addEventListener("click", function(){
+    window.location.href="welcome.html?naming=" + inputValue
+    console.log(inputValue)
+})
+}
+
+</script>
+</body>

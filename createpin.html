@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Pin</title>
+
+    <style>
+        @media (max-width:414px) {
+            
+        
+html, body{
+        padding: 0;
+        margin: 0;
+        width: 100%;
+        height: 100%;
+        overflow-x: hidden;
+
+}
+
+        h3{
+             display: flex;
+    transform: translate(20px, 6px);
+    font-size: 25px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color:#ff8500;
+    font-weight: 500;
+   padding-left: 8px;
+    width: 210px;
+    justify-content: left;
+border-left: 3px solid #ff8500;
+        }
+        p{
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            width: 350px;
+            font-size: 20px;
+            transform: translate(20px);
+        }
+        .divi{
+           transform: translateY(50px);
+           justify-content: center;
+           align-items: center;
+        }
+        input{
+            height: 50px;
+            width: 50px;
+            border: 1px solid #ff8500;
+            caret-color:#ff8500;
+            font-size: 20px;
+            font-weight: 600;
+            text-align: center;
+font-family: 'Courier New', Courier, monospace;
+        }
+        input:focus{
+            outline: none;
+        }
+        #continue{
+             width: 320px;
+    padding: 10px;
+    border-radius: 20px;
+    border: 2px solid #ff8500;
+    background-color: #ff8500;
+    font-size: 15px;
+    font-weight: 600;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color:black;
+    transform: translate(50px, 430px);
+        }
+
+@media (max-width:375px) {
+    #continue{
+        transform: translate(30px, 410px);
+    }
+}
+@media (max-width:360px) {
+     #continue{
+        transform: translate(20px, 410px);
+    }
+    p{
+        transform: translate(10px);
+    }
+}
+    }
+    </style>
+</head>
+<body>
+<h3>Create New PIN</h3>
+<p>Add pin to make your account more secure</p>
+
+    <div class="divi" style="display: flex; gap:20px">
+
+<input type="tel" id="one" pattern="[0-9]*" maxlength="1" size="1" 
+oninput="if(value)nextElementSibling?.focus()"
+onkeydown="if(event.key == 'Backspace'&& !value)previousElementSibling?.focus()"
+>
+<input type="tel" id="two" pattern="[0-9]*" maxlength="1" size="1" 
+oninput="if(value)nextElementSibling?.focus()"
+onkeydown="if(event.key == 'Backspace'&& !value)previousElementSibling?.focus()"
+>
+
+  <input type="tel" id="three" pattern="[0-9]*" maxlength="1" size="1" 
+oninput="if(value)nextElementSibling?.focus()"
+onkeydown="if(event.key == 'Backspace'&& !value)previousElementSibling?.focus()"
+>
+
+  <input type="tel" id="four" pattern="[0-9]*" maxlength="1" size="1" 
+oninput="if(value)nextElementSibling?.focus()"
+onkeydown="if(event.key == 'Backspace'&& !value)previousElementSibling?.focus()"
+>
+
+    </div>
+    <button id="continue">Continue</button>
+  
+    <script>
+       document.getElementById("continue").addEventListener("click", add)
+     function add(){
+        const valueArray=
+    +document.getElementById("one").value +
+     +document.getElementById("two").value +
+    +document.getElementById("three").value +
+ +document.getElementById("four").value
+        
+window.location.href="usernamepage.html"
+console.log(valueArray)
+localStorage.setItem("localSum", valueArray)
+     }
+     
+    </script>
+</body>
+</html>

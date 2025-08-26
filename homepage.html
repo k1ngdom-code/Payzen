@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <link rel="stylesheet" href="homepage.css">
+</head>
+
+<body>
+    <div class="navbar">
+        <li class="first"><img src="payzen img/profile-user.png" alt="" id="userp" width="32px" height="32">
+            <p>Lvl 1</p>
+        </li>
+        <li> <img src="payzen img/notification.png" alt="" id="notif"></li>
+    </div>
+    <div id="messagebox">
+        <span id="cross">+</span>
+        <p>Account created:</p>
+        <span id="date"></span>
+    </div>
+
+    <div id="big">
+        <div id="infoSection">
+            <img id="logo" src="payzen img/letter-p.png" alt="" width="50px">
+            <span id="username"></span>
+            <span id="phone"></span>
+
+            <div id="copy" onclick="navigator.clipboard.writeText(document.getElementById('phone').textContent)">
+                <span id="one">s</span>
+                <span id="two">s</span>
+            </div>
+        </div>
+        <div id="moneycard">
+            <p class="bal">Available balance</p>
+            <p id="balance">&#x20A6 <span id="money">0.00</span></p>
+
+            <p class="history">History</p>
+        </div>
+        <div class="area">
+            <p2>Recent transactions</p2>
+            <span id="more" onclick="window.location.href='statistics.html'">See more</span>
+            <div id="transArea">
+                <!--<p>No recent transactions</p>-->
+                <div id="transactionlist">
+
+                </div>
+            </div>
+         </div>
+       <div id="div">
+         <div class="tbox">
+
+         <!---   <span id="title">Topup</span>
+            <span id="thatdate" style="font-size: 13px; display: flex;
+         position: absolute;transform: translate(-7px, 18px);
+         "></span>
+            <p7 id="p7" style="transform: translate(270px,0px);"> &#x20A6<span id="amountdone"></span></p7>
+         -->
+</div>
+       </div>
+         </div>
+      
+    </div>
+
+
+
+    <p4>Make Payments</p4>
+    <div id="services">
+        <ul id="listing">
+            <li class="items1"><img src="payzen img/mobile.png" onclick="window.location.href='depositpage.html'">
+                <p>Deposit</p>
+            </li>
+            <li class="items2" onclick="window.location.href='topup.html'"><img src="payzen img/phone.png" alt="">
+                <p>Top-up</p>
+            </li>
+            <li class="items3"><img src="payzen img/phone(1).png" alt="">
+                <p>Data</p>
+            </li>
+            <li class="items4"><img src="payzen img/receipt.png" alt=""
+                    onclick="window.location.href='utilitespage.html'">
+                <p>Utilities</p>
+            </li>
+
+        </ul>
+        <p5>Spending data</p5>
+        <div id="spendingcard">
+            <div class="timeframes">
+                <div id="displaybox">
+                    <p id="selection">Today</p>
+                </div>
+                <div id="boxxx">
+                    <ul id="tfs">
+                        <li id="today">Today</li>
+                        <li id="week">This week</li>
+                        <li id="month">This month</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="class1">
+                <p><span id="dot1"></span>Recieved</p>
+                <p2><Span>N</Span> 0.00</p2>
+            </div>
+
+            <div class="class2">
+                <p><span id="dot2"></span>Sent</p>
+                <p2><span>&#x20A6</span> 0.00</p2>
+            </div>
+        </div>
+
+        <div id="bottomNav">
+            <ul>
+                <li><img onclick="window.location.href='homepage.html'" src="payzen img/home - Copy.png" alt=""></li>
+                <li><img onclick="window.location.href='statistics.html'" src="payzen img/diagram.png" alt=""></li>
+                <li><img onclick="window.location.href='settings.html'" src="payzen img/setting - Copy.png" alt=""></li>
+            </ul>
+        </div>
+    </div>
+    <script src="homepage.js"></script>
+    
+  <script>
+        const div=document.getElementById("div")
+        let dateOfOperation=localStorage.getItem("date")
+        let amountOfOp= localStorage.getItem("topupAmount")
+
+
+        if(amountOfOp || dateOfOperation){
+           const div=document.getElementById("div")
+           const divEl= document.createElement("div")
+          
+           
+divEl.innerHTML=`
+ <span id="title">Top up</span>
+            <span id="thatdate">${dateOfOperation}</span>
+            <p7 id="p7"> &#x20A6<span id="amountdone">${amountOfOp}</span></p7>
+
+`
+div.appendChild(divEl)
+        }
+    </script>
+</body>
+
+</html>

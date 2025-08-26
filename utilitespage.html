@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Utilities</title>
+<style>
+    @media(max-width:414px){
+        #bottomNav{
+  position: fixed;
+    z-index: 1;
+margin-top: -300px;
+display: flex;
+background-color: #d87102;
+}
+#bottomNav ul{
+    display: flex;
+    position: absolute;
+     border: 2px solid #ff8500;
+     width: 350px;
+     transform: translate(7px,730px) scale(0.95);
+     border-radius: 30px;
+     background-color: white;
+     box-shadow:  1px 1px 10px;
+}
+#bottomNav ul li{
+    display: block;
+    flex-direction: row;
+    margin-right: 60px;
+  
+
+}
+
+h3 {
+                display: flex;
+                transform: translate(30px, 7px);
+                font-size: 27px;
+                font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+                color: #ff8500;
+                font-weight: 500;
+                padding-left: 8px;
+                width: 300px;
+                justify-content: left;
+                border-left: 3px solid #ff8500;
+            }
+
+#list{
+    display:flex;
+
+}
+#list li{
+    display: block;
+    transform: scale(0.9) translate(-20px);
+    margin-right: 10px;
+    font-size: 18px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+#water{
+    transform: translate(10px);
+    margin-left: 10px;
+}
+#tv{
+    margin-left: 20px;
+}
+    }
+
+    @media (max-width:375px){
+        #bottomNav{
+  position: fixed;
+    z-index: 1;
+margin-top: -300px;
+display: flex;
+background-color: #d87102;
+}
+#bottomNav ul{
+    display: flex;
+    position: absolute;
+     border: 2px solid #ff8500;
+     width: 380px;
+     transform: translate(-23px,-10px) scale(0.8);
+     border-radius: 30px;
+     background-color: white;
+     box-shadow:  1px 1px 10px;
+}
+#bottomNav ul li{
+    display: block;
+    flex-direction: row;
+    margin-right: 70px;
+}
+#list li{
+    margin-right: 20px;
+}
+#bottomNav ul{
+    display: flex;
+    position: absolute;
+     border: 2px solid #ff8500;
+     width: 350px;
+     transform: translate(-15px,660px) scale(0.85);
+}
+
+    }
+    @media(max-width:360px){
+        #bottomNav{
+  position: fixed;
+    z-index: 1;
+margin-top: -300px;
+display: flex;
+background-color: #d87102;
+}
+#bottomNav ul{
+    display: flex;
+    position: absolute;
+     border: 2px solid #ff8500;
+     width: 380px;
+     transform: translate(-37px,700px) scale(0.8);
+     border-radius: 30px;
+     background-color: white;
+     box-shadow:  1px 1px 10px;
+}
+#bottomNav ul li{
+    display: block;
+    flex-direction: row;
+    margin-right: 70px;
+}
+#list li{
+    margin-right: 15px;
+}
+#list li{
+    display: block;
+    transform: scale(0.9) translate(-30px);
+}
+    }
+
+    @media (min-height:812px) {
+    #bottomNav ul{
+ transform: translate(-5px,800px) scale(0.95);
+ width: 330px;
+    }
+
+    #bottomNav ul li{
+        transform: translate(-20px);
+    }
+}
+</style>
+
+
+</head>
+<body>
+    <h3>Utilities</h3>
+<ul id="list">
+    <li><img src="payzen img/electricity.png" alt="">Electricity</li>
+    <li><img src="payzen img/droplet.png" alt=""><span id="water">Water</span></li>
+    <li><img src="payzen img/gamepad.png" alt=""><span id="water">Gaming</span></li>
+    <li><img src="payzen img/television.png" alt=""><span id="tv">TV</span></li>
+</ul>
+
+ <div id="bottomNav">
+            <ul>
+                <li><img onclick="window.location.href='homepage.html'" src="payzen img/home - Copy.png" alt=""></li>
+                <li><img onclick="window.location.href='statistics.html'"  src="payzen img/diagram.png" alt=""></li>
+                <li><img onclick="window.location.href='settings.html'"  src="payzen img/setting - Copy.png" alt=""></li>
+            </ul>
+        </div>
+</body>
+</html>

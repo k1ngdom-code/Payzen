@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proof of residency</title>
+    <link rel="stylesheet" href="proof.css">
+</head>
+<body>
+    <h3>Proof of residency</h3>
+    <p1>Prove you live in Nigeria</p1>
+    <br>
+    <p2>Nationality</p2>
+    <div class="country">
+        <p class="p">Nigeria<span class="change">Change</span></p>
+    </div>
+
+    <p3>Choose Verification Method</p3>
+
+    <ul class="list">
+        <li><input type="radio" name="yes" id="1" value="yes"><img src="payzen img\id-card.png" alt=""><label for="1">National Identity Card</label></input></li>
+        <li><input type="radio" name="yes" id="2" value="no"><img src="payzen img\driver-license.png" alt=""><label for="2">Driver's License</label></input></li>
+        <li><input type="radio" name="yes" id="3"><img src="payzen img\file.png" alt=""><label for="3" id="nin">NIN</label></input></li>
+    </ul>
+<div id="cont">
+    <button id="verify" onclick="verify()">Verify</button>
+</div>
+    <script>
+const nin= document.getElementById("nin")
+var link=''
+
+nin.addEventListener("click", function(){
+link = 'ninpage.html'
+})
+
+function verify(){
+
+    window.location.href= link
+}
+    </script>
+</body>
+</html>

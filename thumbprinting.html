@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thumbprinting</title>
+    <style>
+        @media (max-width:414px) {
+
+            html,
+            body {
+                padding: 0;
+                margin: 0;
+                width: 100%;
+                height: 100%;
+                overflow-x: hidden;
+
+            }
+
+            h3 {
+                display: flex;
+                transform: translate(30px, 7px);
+                font-size: 27px;
+                font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+                color: #ff8500;
+                font-weight: 500;
+                padding-left: 8px;
+                width: 300px;
+                justify-content: left;
+                border-left: 3px solid #ff8500;
+            }
+
+            p {
+                font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+                width: 350px;
+                font-size: 20px;
+                transform: translate(20px);
+            }
+
+            #thumbprint {
+                display: flex;
+                transform: translate(140px, 130px);
+            }
+
+            p2 {
+                display: flex;
+                transform: translate(40px, 170px);
+                font-size: 20px;
+                font-weight: 100;
+                font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+            }
+
+            #continue {
+                width: 300px;
+                padding: 10px;
+                border-radius: 20px;
+                border: 2px solid #ff8500;
+                background-color: #ff8500;
+                font-size: 15px;
+                font-weight: 600;
+                font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+                color: black;
+                transform: translate(55px, 270px);
+            }
+
+            #skip {
+                width: 300px;
+                padding: 10px;
+                border-radius: 20px;
+                border: 2px solid #ff8500;
+                background-color: white;
+                font-size: 15px;
+                font-weight: 600;
+                font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+                color: #ff8500;
+                transform: translate(55px, 360px);
+
+            }
+
+            #modal {
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                flex-direction: column;
+                background-color: whitesmoke;
+                width: 300px;
+                height: 300px;
+                z-index: 1;
+                position: fixed;
+                transform: translate(28px, -50px) scale(0);
+                padding: 30px;
+                border-radius: 10px;
+                box-shadow: 4px 40px 40px rgba(8, 8, 8, 0.4);
+                transition: 0.5s ease;
+            }
+
+           
+        }
+
+        @media (max-width:375px) {
+            #continue {
+                transform: translate(45px, 250px);
+            }
+
+            #skip {
+                transform: translate(45px, 340px);
+            }
+
+            p2 {
+                transform: translate(15px, 170px);
+            }
+
+            #thumbprint {
+                transform: translate(120px, 130px);
+            }
+
+            #modal {
+                transform: translate(8px, -50px) scale(0);
+                transition: 0.5s ease;
+            }
+        }
+
+        @media (max-width:360px) {
+            #thumbprint {
+                transform: translate(120px, 130px);
+            }
+
+            p2 {
+                transform: translate(10px, 170px);
+            }
+
+            #continue {
+                transform: translate(25px, 250px);
+            }
+
+            #skip {
+                transform: translate(25px, 340px);
+            }
+
+            #modal {
+                transform: translate(-2px, -50px) scale(0);
+                transition: 0.5s ease;
+            }
+
+        }
+    </style>
+</head>
+
+<body>
+    <h3>Set Your Fingerprint</h3>
+    <p>Add fingerprint to make your account more secure</p>
+    <img src="payzen img/fingerprint - Copy.png" alt="" id="thumbprint">
+    
+    <p2>Please put finger on scanner to get started</p2>
+    <button id="skip" onclick="next()">Skip</button>
+    <button id="continue" onclick="next()">Continue</button>
+
+    <script>
+
+    function next(){
+        window.location.href='createpin.html'
+    }
+
+
+    </script>
+</body>
+
+</html>

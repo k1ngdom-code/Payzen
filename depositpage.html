@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deposit</title>
+    <link rel="stylesheet" href="topup.css">
+    <link rel="stylesheet" href="depositpage.css">
+   
+</head>
+<body>
+    <img src="payzen img/letter-p.png" width="32px" id="logoimage">
+<h3>Deposit into your account here</h3>
+<p class="amountpara">Amount</p>
+<input type="text" id="depositAmount" placeholder="&#x20A6 0000">
+<div class="amount">
+    <ul class="amountlist">
+        <li id="fivehunds">
+            <p>&#x20A6 500</p>
+        </li>
+        <li id="onegrand">
+            <p>&#x20A6 1000</p>
+        </li>
+        <li id="twogrand">
+            <p>&#x20A6 2000</p>
+        </li>
+        <li id="fivek">
+            <p>&#x20A6 5000</p>
+        </li>
+        <li id="tenk">
+            <p>&#x20A6 10000</p>
+        </li>
+        <li id="fifteenk">
+            <p>&#x20A6 15000</p>
+        </li>
+    </ul>
+</div>
+<!--Pin modal-->
+<div id="box">
+        <div id="modal">
+            <p id="red" style="color: red;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            transform: translate(100px,200px);
+            display: none;
+            position: absolute;
+            ">Incorrect PIN </p>
+            <span id="closefirst">+</span>
+            <p9>&#x20A6<span id="amountchosen">1000</span> </p9>
+            <p>Enter pin to confirm</p>
+            <!--pinpart-->
+            <div class="divi" style="display: flex; gap:20px">
+
+                <input type="tel" id="one" pattern="[0-9]*" maxlength="1" size="1"
+                    oninput="if(value)nextElementSibling?.focus()"
+                    onkeydown="if(event.key == 'Backspace'&& !value)previousElementSibling?.focus()">
+                <input type="tel" id="two" pattern="[0-9]*" maxlength="1" size="1"
+                    oninput="if(value)nextElementSibling?.focus()"
+                    onkeydown="if(event.key == 'Backspace'&& !value)previousElementSibling?.focus()">
+
+                <input type="tel" id="three" pattern="[0-9]*" maxlength="1" size="1"
+                    oninput="if(value)nextElementSibling?.focus()"
+                    onkeydown="if(event.key == 'Backspace'&& !value)previousElementSibling?.focus()">
+
+                <input type="tel" id="four" pattern="[0-9]*" maxlength="1" size="1"
+                    oninput="if(value)nextElementSibling?.focus()"
+                    onkeydown="if(event.key == 'Backspace'&& !value)previousElementSibling?.focus()">
+
+            </div>
+            <button id="openPaystack">Continue</button>
+
+
+        </div>
+    </div>
+    <button id="pay">Proceed</button>
+
+    <!--Show when payment was successful-->
+ <div id="donemodal" style="display: none;">
+        <div class="done">
+            <img src="payzen img/phone(1).png" alt="">
+            <h3>Request Sent!</h3>
+           <span id="b"><button id="backtohome">Back</button></span>
+            <span id="closedone">+</span>
+          
+        </div>
+    </div>
+
+    <button id="back" onclick="window.location.href='homepage.html'">Back</button>
+<script>
+
+const continueToPayStack= document.getElementById("openPaystack")
+continueToPayStack.addEventListener("click", function(){
+  
+
+    //Paystack code goes here
+    //Emailjs code goes here
+})
+
+const inputAmount= document.getElementById("depositAmount")
+
+const five= document.getElementById("fivehunds")
+const onek= document.getElementById("onegrand")
+const twogrand= document.getElementById("twogrand")
+const fivek= document.getElementById("fivek")
+const tenk= document.getElementById("tenk")
+const fifteenk=document.getElementById("fifteenk")
+
+five.addEventListener("click", function(){
+    inputAmount.value="500"
+})
+onek.addEventListener("click", function(){
+    inputAmount.value="1000"
+})
+
+twogrand.addEventListener("click", function(){
+    inputAmount.value="2000"
+})
+fivek.addEventListener("click", function(){
+    inputAmount.value="5000"
+})
+tenk.addEventListener("click", function(){
+    inputAmount.value="10000"
+})
+fifteenk.addEventListener("click", function(){
+    inputAmount.value="15000"
+})
+
+
+// for the pin section
+const pinmodal = document.getElementById("box")
+const openPinModal = document.getElementById("pay")
+const closePinModal = document.getElementById("closefirst")
+const continueToDone = document.getElementById("openPaystack")
+
+continueToDone.addEventListener('click', function () {
+    pinmodal.style.transform="scale(0)"
+    doneModal.style.display="block"
+    doneModal.style.transform = "scale(1)"
+})
+// for the done modal
+const doneModal = document.getElementById("donemodal")
+const closeDoneModal = document.getElementById("closedone")
+
+closeDoneModal.addEventListener('click', function () {
+    doneModal.style.transform = "scale(0)"
+})
+
+openPinModal.addEventListener("click", () => {
+    pinmodal.style.transform = "scale(1)"
+     const amt=document.getElementById("amountchosen")
+amt.innerHTML= inputAmount.value
+})
+closePinModal.addEventListener("click", function () {
+    pinmodal.style.transform = "scale(0)"
+    
+})
+closeDoneModal.addEventListener('click', function () {
+    doneModal.style.transform = "scale(0)"
+})
+</script>
+
+</body>
+</html>
